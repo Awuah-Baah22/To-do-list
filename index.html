@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Todo App</title>
+    <!-- Link to Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to your CSS -->
+    <style>
+        .hidden{
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-r from-cyan-100 to-blue-200 min-h-screen p-8">
+    <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden p-6">
+        <h1 class="text-2xl font-bold text-center text-gray-800 mb-4">My Todo List</h1>
+
+        <form id="task-form" class="mb-4 flex">
+            <input id="new-task-input" type="text" placeholder="What needs to be done?" 
+                   class="flex-1 px-4 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <button type="submit" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-r-lg">
+                Add
+            </button>
+        </form>
+
+        <div id="tasks-container" class="space-y-2">
+            <!-- Tasks will be inserted here by JavaScript -->
+        </div>
+
+        <div id="empty-state" class="text-center py-8 text-gray-500">
+            <p>No tasks yet. Add one above!</p>
+        </div>
+    </div>
+
+    <!-- Link to your JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html> 
